@@ -171,7 +171,7 @@
 		line-height: 1.4; }
 	header p, main article, section {
 		line-height: 1.8em; }
-	section details li {
+	section details li, section details li li dt {
 		line-height: 2.5; }
 	details > ul dl ul {
 		list-style-type: disc; }
